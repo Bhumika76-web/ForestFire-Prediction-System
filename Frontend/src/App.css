@@ -1,0 +1,38 @@
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #0f172a; /* slate-900 */
+    color: #cbd5e1; /* slate-300 */
+}
+
+.map-grid {
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    grid-template-rows: repeat(15, 1fr);
+    border: 1px solid #334155;
+    aspect-ratio: 4 / 3;
+}
+
+.map-cell {
+    transition: background-color 0.3s ease-in-out, border 0.2s ease;
+}
+
+.patrol-route {
+    border: 2px solid #fde047; /* yellow-300 */
+    box-shadow: 0 0 8px #fde047;
+    z-index: 10;
+}
+
+.live-dot {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #1e293b; }
+::-webkit-scrollbar-thumb { background: #475569; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #64748b; }

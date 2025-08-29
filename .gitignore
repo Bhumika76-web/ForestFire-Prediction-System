@@ -1,13 +1,17 @@
+Ignore all Python virtual environment folders anywhere in the project
+**/.venv/
 
-.venv/
-pycache/
+Ignore Python cache folders
+**/pycache/
 
+Ignore the Node.js dependencies folder
+Frontend/node_modules/
 
-node_modules/
+CRITICAL: Ignore the environment file with our secret API keys
+Backend/.env
 
-.env
-
-
+Ignore IDE-specific settings folders
 .vscode/
 
+Ignore OS-specific files
 .DS_Store
