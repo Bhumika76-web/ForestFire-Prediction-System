@@ -1,0 +1,16 @@
+temp,humidity,wind,vegetation,target
+35,40,15,pine,1
+32,45,10,pine,1
+28,60,5,broadleaf,0
+30,55,8,scrub,0
+38,35,20,pine,1
+25,70,3,grass,0
+33,50,12,scrub,1
+40,30,25,pine,1
+29,65,7,broadleaf,0
+36,42,18,grass,1
+31,58,9,grass,0
+34,48,14,scrub,1
+27,68,6,broadleaf,0
+39,33,22,pine,1
+37,38,19,grass,1
